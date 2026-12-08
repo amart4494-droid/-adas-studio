@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d141e">
+  <title>Repair ADAS Studio</title>
+  <style>
+    :root { color-scheme: dark; font: 100%/1.5 system-ui, sans-serif; color: #edf4fa; background: #0d141e; }
+    body { margin: 0; padding: max(24px, env(safe-area-inset-top)) 20px 24px; }
+    main { max-width: 29rem; margin: 5vh auto; }
+    p { color: #c0cede; }
+    a, button { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid #cdf774; font: inherit; }
+    a { background: #cdf774; color: #102017; text-decoration: none; font-weight: 700; }
+    button { background: #152232; color: inherit; }
+    [hidden] { display: none; }
+  </style>
+  <script defer src="./repair.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Repair ADAS Studio</h1>
+    <p id="repair-status" role="status">Updating the offline cache. Your saved designs stay on this device.</p>
+    <a id="open-app" href="./launch.html">Open ADAS Studio online</a>
+    <button id="retry" type="button" hidden>Retry update</button>
+    <noscript><p>Enable JavaScript in Safari to update the app.</p></noscript>
+  </main>
+</body>
+</html>

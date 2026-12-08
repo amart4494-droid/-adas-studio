@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d141e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ADAS Studio">
+<meta name="description" content="Build a vehicle sensor architecture and explore its horizontal coverage.">
+<title>ADAS Studio</title>
+<link rel="manifest" href="./app.webmanifest">
+<link rel="apple-touch-icon" href="./icons/apple-180.png">
+<link rel="icon" href="./icons/icon-192.png">
+<link rel="stylesheet" href="./studio.css">
+<script type="module" src="./studio.js"></script>
+</head>
+<body>
+<div class="app" id="app">
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="ADAS Studio garage"><span class="brand-icon"></span></a>
+    <div class="design-meta"><button class="project" id="project" data-act="design">Project Aurora</button><span id="design-summary"></span></div>
+    <span id="app-status" class="app-status" aria-live="polite"><i></i><span>Opening garage</span></span>
+    <button class="icon-btn garage-btn" data-act="garage" aria-label="Garage"></button>
+    <button class="icon-btn" id="options" data-act="options" aria-label="More options"></button>
+  </header>
+  <main class="workspace">
+    <section class="stage" aria-label="Design workspace">
+      <div class="stage-head">
+        <div class="seg" id="main-mode" aria-label="Diagram mode"></div>
+        <div class="spacer"></div>
+        <div class="diagram-tools" id="diagram-tools"></div>
+      </div>
+      <div class="map" id="map">
+        <canvas id="diagram" tabindex="0" aria-label="Interactive vehicle and sensor diagram"></canvas>
+        <div class="map-badge" id="map-badge"></div>
+        <div id="map-tools"></div>
+        <div id="map-note"></div>
+      </div>
+      <div id="dock" aria-label="Sensor controls"></div>
+    </section>
+  </main>
+</div>
+<dialog id="sheet" aria-labelledby="sheet-title">
+  <div class="sheet-grip"></div>
+  <header class="sheet-head"><button class="icon-btn" data-act="back-sheet" id="sheet-back" aria-label="Back"></button><h2 id="sheet-title"></h2><button class="icon-btn" data-act="close-sheet" id="sheet-close" aria-label="Close"></button></header>
+  <div class="sheet-body" id="sheet-body"></div>
+</dialog>
+<input type="file" id="import-file" accept="application/json,.json" hidden>
+<div class="toast" id="toast" role="status"></div>
+<noscript>ADAS Studio needs JavaScript to display and save your vehicle.</noscript>
+</body>
+</html>
